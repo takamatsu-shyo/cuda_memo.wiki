@@ -1,1 +1,10 @@
-Welcome to the cuda_memo wiki!
+# Reading materials
+## CUDA C++ Best Practices Guide
+https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
+
+## Fundamental CUDA Optimization
+https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/Documentation%20Documents/Workshops/Advanced%20User%20Workshop%20Oct%202014/NCSA02_Fundamental_CUDA_Optimization.pdf
+P. 12, Launch Configuration: Summary
+
+## NVIDIA Nsight Systems user guide
+https://docs.nvidia.com/nsight-systems/UserGuide/index.html#
