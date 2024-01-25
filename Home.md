@@ -2,6 +2,10 @@
 ## CUDA C++ Best Practices Guide
 https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
+## CUDA C Programming Guide
+https://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf
+
+Page 7
 ```
 It its core are three key abstractions — a hierarchy of thread groups, shared memories, and barrier
 synchronization — that are simply exposed to the programmer as a minimal set of language extensions.
