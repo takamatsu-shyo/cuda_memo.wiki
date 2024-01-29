@@ -113,6 +113,11 @@ because this provides optimal computing efficiency and facilitates coalescing.
 
 ```
 
+```
+The CUDA Toolkit Samples provide several helper functions for error checking with the various CUDA APIs; 
+these helper functions are located in the samples/common/inc/helper_cuda.h file in the CUDA Toolkit.
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
