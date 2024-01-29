@@ -43,6 +43,11 @@ as more processors are added to a system with a fixed problem size per processor
 i.e., where the overall problem size increases as the number of processors is increased.
 ```
 
+```
+Thrust provides a rich collection of data parallel primitives 
+such as scan, sort, and reduce, which can be composed together 
+to implement complex algorithms with concise, readable source code. 
+```
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
