@@ -118,6 +118,19 @@ The CUDA Toolkit Samples provide several helper functions for error checking wit
 these helper functions are located in the samples/common/inc/helper_cuda.h file in the CUDA Toolkit.
 ```
 
+```
+The NVIDIA Management Library (NVML) is a C-based interface 
+that provides direct access to the queries and commands exposed via nvidia-smi 
+intended as a platform for building 3rd-party system management applications. 
+```
+
+```
+Performance optimization revolves around three basic strategies:
+
+- Maximizing parallel execution
+- Optimizing memory usage to achieve maximum memory bandwidth
+- Optimizing instruction usage to achieve maximum instruction throughput
+```
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
