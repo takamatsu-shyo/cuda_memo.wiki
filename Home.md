@@ -37,6 +37,12 @@ Strong scaling is a measure of how, for a fixed overall problem size,
 the time to solution decreases as more processors are added to a system.
 ```
 
+```
+Weak scaling is a measure of how the time to solution changes 
+as more processors are added to a system with a fixed problem size per processor; 
+i.e., where the overall problem size increases as the number of processors is increased.
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
