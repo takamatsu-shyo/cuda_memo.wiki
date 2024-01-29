@@ -23,7 +23,7 @@ barrier at which all threads in the block must wait before any is allowed to pro
 ## CUDA C++ Best Practices Guide
 https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
-https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-C---Best-Practices-Guide
+[MEMO]https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-C---Best-Practices-Guide
 
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
