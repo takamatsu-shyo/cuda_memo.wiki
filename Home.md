@@ -131,6 +131,26 @@ Performance optimization revolves around three basic strategies:
 - Optimizing memory usage to achieve maximum memory bandwidth
 - Optimizing instruction usage to achieve maximum instruction throughput
 ```
+
+```
+NVCC Options
+
+It supports a number of command-line parameters, 
+of which the following are especially useful for optimization and related best practices:
+
+-maxrregcount=N specifies the maximum number of registers kernels can use at a per-file level. 
+ See [Register Pressure](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#register-pressure). 
+(See also the__launch_bounds__ qualifier discussed in Execution Configuration 
+ of the CUDA C++ Programming Guide to control the number of registers used on a per-kernel basis.)
+
+ --ptxas-options=-v or -Xptxas=-v lists per-kernel register, shared, and constant memory usage.
+ -ftz=true (denormalized numbers are flushed to zero)
+ -prec-div=false (less precise division)
+ -prec-sqrt=false (less precise square root)
+ -use_fast_math compiler option of nvcc coerces every functionName() call to the equivalent __functionName() call. 
+  This makes the code run faster at the cost of diminished precision and accuracy. 
+  See [Math Libraries](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#math-libraries).
+```
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
