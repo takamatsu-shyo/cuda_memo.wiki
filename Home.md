@@ -23,6 +23,14 @@ barrier at which all threads in the block must wait before any is allowed to pro
 ## CUDA C++ Best Practices Guide
 https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
+```
+The following example is based on gprof, which is an open-source profiler for Linux platforms from the GNU Binutils collection.
+
+
+[Strong Scaling and Amdahl’s Law](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#strong-scaling-and-amdahls-law) describes strong scaling, which allows us to set an upper bound for the speedup with a fixed problem size. [Weak Scaling and Gustafson’s Law](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#weak-scaling-and-gustafsons-law) describes weak scaling, where the speedup is attained by growing the problem size. In many applications, a combination of strong and weak scaling is desirable.
+
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
