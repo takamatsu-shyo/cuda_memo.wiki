@@ -21,9 +21,9 @@ points in the kernel by calling the __syncthreads() intrinsic function; __syncth
 barrier at which all threads in the block must wait before any is allowed to proceed.
 ```
 ## CUDA C++ Best Practices Guide
-https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
-[MEMO](https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-C---Best-Practices-Guide)
+[My MEMO](https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-C---Best-Practices-Guide)
+
 
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
