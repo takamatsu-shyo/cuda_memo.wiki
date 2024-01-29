@@ -64,11 +64,12 @@ then these functions can be tested on both the CPU and the GPU, thereby increasi
 Therefore, to accurately measure the elapsed time for a particular call or sequence of CUDA calls, 
 it is necessary to synchronize the CPU thread with the GPU by calling cudaDeviceSynchronize() 
 immediately before starting and stopping the CPU timer. 
-cudaDeviceSynchronize()blocks the calling CPU thread until all CUDA calls previously issued by the thread are completed.
-```
 
-```
-cudaStreamSynchronize() blocks the CPU thread until all CUDA calls previously issued into the given stream have completed. cudaEventSynchronize() blocks until a given event in a particular stream has been recorded by the GPU. 
+cudaDeviceSynchronize() blocks the calling CPU thread until all CUDA calls previously issued by the thread are completed.
+
+cudaStreamSynchronize() blocks the CPU thread until all CUDA calls previously issued into the given stream have completed. 
+
+cudaEventSynchronize() blocks until a given event in a particular stream has been recorded by the GPU. 
 ```
 
 ## CUDA for Tegra
