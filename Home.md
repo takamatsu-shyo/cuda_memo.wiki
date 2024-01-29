@@ -67,6 +67,9 @@ immediately before starting and stopping the CPU timer.
 cudaDeviceSynchronize()blocks the calling CPU thread until all CUDA calls previously issued by the thread are completed.
 ```
 
+```
+cudaStreamSynchronize() blocks the CPU thread until all CUDA calls previously issued into the given stream have completed. cudaEventSynchronize() blocks until a given event in a particular stream has been recorded by the GPU. 
+```
 
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
