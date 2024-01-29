@@ -86,6 +86,13 @@ and a comparison of the effective or requested bandwidth to the actual bandwidth
 presents a good estimate of how much bandwidth is wasted by suboptimal coalescing of memory accesses 
 ```
 
+```
+The --ptxas                                  options=v option of nvcc details the number of registers
+ used per thread for each kernel. 
+See Hardware Multithreading of the CUDA C++ Programming Guide for the register allocation formulas 
+for devices of various compute capabilities and Features 
+and Technical Specifications of the CUDA C++ Programming Guide for the total number of registers available on those devices. 
+```
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
