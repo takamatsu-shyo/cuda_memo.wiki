@@ -55,6 +55,11 @@ and regions of code in standard C, C++ and Fortran
 that should be offloaded from a host CPU to an attached accelerator such as a CUDA GPU. 
 ```
 
+```
+if most functions are defined as __host__ __device__ rather than just __device__ functions, 
+then these functions can be tested on both the CPU and the GPU, thereby increasing our confidence 
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
