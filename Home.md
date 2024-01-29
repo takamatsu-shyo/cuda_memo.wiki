@@ -72,6 +72,20 @@ cudaStreamSynchronize() blocks the CPU thread until all CUDA calls previously is
 cudaEventSynchronize() blocks until a given event in a particular stream has been recorded by the GPU. 
 ```
 
+```
+    Requested Global Load Throughput
+    Requested Global Store Throughput
+    Global Load Throughput
+    Global Store Throughput
+    DRAM Read Throughput
+    DRAM Write Throughput
+
+It’s important to note that both numbers are useful. 
+The actual memory throughput shows how close the code is to the hardware limit, 
+and a comparison of the effective or requested bandwidth to the actual bandwidth 
+presents a good estimate of how much bandwidth is wasted by suboptimal coalescing of memory accesses 
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
