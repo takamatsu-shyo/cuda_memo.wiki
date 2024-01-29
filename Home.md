@@ -60,6 +60,14 @@ if most functions are defined as __host__ __device__ rather than just __device__
 then these functions can be tested on both the CPU and the GPU, thereby increasing our confidence 
 ```
 
+```
+Therefore, to accurately measure the elapsed time for a particular call or sequence of CUDA calls, 
+it is necessary to synchronize the CPU thread with the GPU by calling cudaDeviceSynchronize() 
+immediately before starting and stopping the CPU timer. 
+cudaDeviceSynchronize()blocks the calling CPU thread until all CUDA calls previously issued by the thread are completed.
+```
+
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
