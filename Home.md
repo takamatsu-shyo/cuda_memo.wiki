@@ -32,6 +32,11 @@ which is an open-source profiler for Linux platforms from the GNU Binutils colle
 [Strong Scaling and Amdahl’s Law](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#strong-scaling-and-amdahls-law) describes strong scaling, which allows us to set an upper bound for the speedup with a fixed problem size. [Weak Scaling and Gustafson’s Law](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#weak-scaling-and-gustafsons-law) describes weak scaling, where the speedup is attained by growing the problem size. In many applications, a combination of strong and weak scaling is desirable.
 "
 
+```
+Strong scaling is a measure of how, for a fixed overall problem size, 
+the time to solution decreases as more processors are added to a system.
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
