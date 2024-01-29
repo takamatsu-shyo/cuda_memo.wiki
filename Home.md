@@ -1,6 +1,4 @@
 # Reading materials
-## CUDA C++ Best Practices Guide
-https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
 ## CUDA C Programming Guide
 https://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf
@@ -16,14 +14,17 @@ p.12
 On current GPUs, a thread block may contain up to 1024 threads.
 ```
 
-
-
 p.13
 ```
 More precisely, one can specify synchronization
 points in the kernel by calling the __syncthreads() intrinsic function; __syncthreads() acts as a
 barrier at which all threads in the block must wait before any is allowed to proceed.
 ```
+## CUDA C++ Best Practices Guide
+https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
+
+## CUDA for Tegra
+https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
 ## Fundamental CUDA Optimization
 https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/Documentation%20Documents/Workshops/Advanced%20User%20Workshop%20Oct%202014/NCSA02_Fundamental_CUDA_Optimization.pdf
