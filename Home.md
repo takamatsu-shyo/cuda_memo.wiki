@@ -95,15 +95,20 @@ and Technical Specifications of the CUDA C++ Programming Guide for the total num
 ```
 
 ```
-Medium Priority: The number of threads per block should be a multiple of 32 threads, because this provides optimal computing efficiency and facilitates coalescing.
+Medium Priority: The number of threads per block should be a multiple of 32 threads, 
+because this provides optimal computing efficiency and facilitates coalescing.
 
-- Threads per block should be a multiple of warp size to avoid wasting computation on under-populated warps and to facilitate coalescing.
+- Threads per block should be a multiple of warp size to avoid wasting computation 
+  on under-populated warps and to facilitate coalescing.
 
-- A minimum of 64 threads per block should be used, and only if there are multiple concurrent blocks per multiprocessor.
+- A minimum of 64 threads per block should be used, 
+  and only if there are multiple concurrent blocks per multiprocessor.
 
-- Between 128 and 256 threads per block is a good initial range for experimentation with different block sizes.
+- Between 128 and 256 threads per block is a good initial range 
+  for experimentation with different block sizes.
 
-- Use several smaller thread blocks rather than one large thread block per multiprocessor if latency affects performance. 
+- Use several smaller thread blocks rather than one large thread block per multiprocessor 
+  if latency affects performance. 
   This is particularly beneficial to kernels that frequently call __syncthreads().
 
 ```
