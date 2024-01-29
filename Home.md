@@ -48,6 +48,13 @@ Thrust provides a rich collection of data parallel primitives
 such as scan, sort, and reduce, which can be composed together 
 to implement complex algorithms with concise, readable source code. 
 ```
+
+```
+The OpenACC standard provides a set of compiler directives to specify loops 
+and regions of code in standard C, C++ and Fortran 
+that should be offloaded from a host CPU to an attached accelerator such as a CUDA GPU. 
+```
+
 ## CUDA for Tegra
 https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
