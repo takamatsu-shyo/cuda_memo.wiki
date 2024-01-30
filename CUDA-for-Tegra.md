@@ -1,1 +1,1 @@
-aaa
+https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
