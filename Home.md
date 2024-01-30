@@ -1,5 +1,7 @@
 # Reading materials
 
+[My MEMO](https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-C-Programming-Guide)
+
 ## CUDA C Programming Guide
 
 Ref: https://docs.nvidia.com/cuda/pdf/CUDA_C_Programming_Guide.pdf
