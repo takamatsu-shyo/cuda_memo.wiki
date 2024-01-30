@@ -27,7 +27,6 @@ barrier at which all threads in the block must wait before any is allowed to pro
 
 ## CUDA for Tegra
 [My MEMO](https://github.com/takamatsu-shyo/cuda_memo/wiki/CUDA-for-Tegra)
-https://docs.nvidia.com/cuda/cuda-for-tegra-appnote/
 
 ## Fundamental CUDA Optimization
 https://bluewaters.ncsa.illinois.edu/liferay-content/document-library/Documentation%20Documents/Workshops/Advanced%20User%20Workshop%20Oct%202014/NCSA02_Fundamental_CUDA_Optimization.pdf
