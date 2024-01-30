@@ -1,4 +1,3 @@
-https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/
 
 ```
 The following example is based on gprof, 
